@@ -364,8 +364,7 @@ def replace_js_var(html_text: str, var_name: str, new_value_js: str) -> tuple[st
     Restituisce (nuovo_testo, successo).
     """
     pattern = rf'(var\s+{re.escape(var_name)}\s*=\s*)(\{{[\s\S]*?\}})(;)'
-    replacement = rf'\g<1>{new_value_js}\3'
-    new_text, n = re.subn(pattern, replacement, html_text, count=1)
+    new_text, n = re.subn(pattern, lambda m: m.group(1) + new_value_js + m.group(3), html_text, count=1)
     return new_text, n > 0
 
 # ─── 8. Aggiorna characters.json ─────────────────────────────────────────────
