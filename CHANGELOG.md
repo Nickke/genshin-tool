@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.9 (2026-12-13)
+- Fix: l'arma del Viaggiatore (salvata come Traveler) ora viene abbinata al personaggio TravelerCryo/TravelerAnemo/ecc. Prima veniva aggiunta un'arma predefinita (DullBlade) in piu nell'inventario.
+
 ## v2.0.8 (2026-12-13)
 - Fix: la scansione Dev Items non si ferma più alla prima ripetizione di nome (si fermava a pagina 2 e perdeva ~300 materiali). Ora rilegge il nome una volta e termina solo dopo 3 ripetizioni consecutive.
 
