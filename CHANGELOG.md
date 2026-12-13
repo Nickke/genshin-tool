@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.8 (2026-12-13)
+- Fix: la scansione Dev Items non si ferma più alla prima ripetizione di nome (si fermava a pagina 2 e perdeva ~300 materiali). Ora rilegge il nome una volta e termina solo dopo 3 ripetizioni consecutive.
+
 ## v2.0.7 (2026-11-13)
 - Fix: skip Manekin/Manekina in character scan (non hanno UI costellazioni standard)
 - Fix: la scansione personaggi non si blocca più dopo Manekin/Manekina
