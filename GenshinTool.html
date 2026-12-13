@@ -3001,23 +3001,23 @@ function rAb(){
 
 // ── TEATRO IMMAGINARIO ────────────────────────────────────────────────────────
 var TEATRO_SEASON={
-  name:"Stagione 29 — Novembre 2026",version:"7.2",
-  elems:["hydro","electro","geo"],
-  opening:["Yelan","Aino","Flins","Fischl","Zhongli","Kachina"],
-  guests:["Qiqi","Odette","Vesna","Jahoda"],
-  blessing:"HP, ATK e DEF +20% per ogni personaggio di apertura posseduto. Potenziati: Electro-Charged e Crystallize per Hydro/Electro/Geo.",
+  name:"Stagione 30 \u2014 Dicembre 2026",version:"7.2",
+  elems:["pyro","hydro","geo"],
+  opening:["Arlecchino","Bennett","Furina","Xingqiu","Navia","Illuga"],
+  guests:["Chasca","Varesa","Kinich","Iansan"],
+  blessing:"HP, ATK e DEF +20% per ogni personaggio di apertura posseduto. Elementi ammessi: Pyro, Hydro, Geo.",
   blessings:[
-    {name:"Electro Surge",elem:"electro",desc:"Electro-Charged e Superconduct: +bonus ATK. Core per personaggi Electro come Fischl e Mitya."},
-    {name:"Crystal Shield",elem:"geo",desc:"Crystallize: +DEF e +CRIT DMG per il personaggio attivo. Core Zhongli/Kachina."},
-    {name:"Aqua Flow",elem:"hydro",desc:"Vaporize e Bloom: bonus Max HP. Potenzia Yelan e Aino."}
+    {name:"Pyro",elem:"pyro",desc:"Suggerimento: portare Pyro per innescare i Flamegranate del boss (Gluttonous Yumkasaur Mountain King). Core Arlecchino/Bennett."},
+    {name:"Hydro",elem:"hydro",desc:"Suggerimento: Vaporize con Pyro. Core Furina/Xingqiu."},
+    {name:"Geo",elem:"geo",desc:"Suggerimento: Crystallize e scudi. Core Navia/Illuga."}
   ],
   charsPerAct:4,maxUses:2,
   acts:[],
   rotation:[
-    "Fischl usa Skill → Oz generato → Electro DMG costante su tutti i nemici",
-    "Yelan/Aino usa Skill/Burst → applicazione Hydro → innesca Electro-Charged",
-    "Zhongli Burst → Petrification + scudo Geo → buff Crystal Shield attivo",
-    "DPS Electro (Flins, Mitya) in campo → massimizza Electro-Charged + Crystallize CRIT DMG"
+    "Atto con Flamegranate: usa un personaggio Pyro (Arlecchino, Bennett) per accenderli",
+    "Furina/Xingqiu applicano Hydro \u2192 Vaporize con il DPS Pyro",
+    "Navia/Illuga come DPS o supporto Geo per Crystallize e scudo",
+    "Ospiti speciali (Chasca, Varesa, Kinich, Iansan) in campo per completare la squadra"
   ],
   pruneBuffs:[]
 };
@@ -8886,24 +8886,28 @@ function renderGuide(cont){
 // ── EVENTS ────────────────────────────────────────────────────────────────────
 var GENSHIN_EVENTS = {
   version: "7.2",
-  lastUpdated: "2026-11-09",
+  lastUpdated: "2026-12-13",
   bannerPhase1: [
-    {type:"char", chars5:["Vesna","Vodyanitsa"], chars4:["Faruzan","Chongyun","Diona"], start:"2026-09-23", end:"2026-10-13", note:"Ver 7.1 Fase 1 — terminata il 13/10. Vesna (Anemo Sword) e Vodyanitsa (Hydro Catalyst) — debutto."},
+    {type:"char", chars5:["Vesna","Vodyanitsa"], chars4:["Faruzan","Chongyun","Diona"], start:"2026-09-23", end:"2026-10-13", note:"Ver 7.1 Fase 1 \u2014 terminata il 13/10. Vesna (Anemo Sword) e Vodyanitsa (Hydro Catalyst) \u2014 debutto."},
     {type:"weapon", weapons:["BeyondTheChrysalis","HymnOfTheMaelstrom"], start:"2026-09-23", end:"2026-10-13"},
-    {type:"char", chars5:["Skirk","Escoffier"], chars4:["Dahlia","Candace","Mika"], start:"2026-10-13", end:"2026-11-03", note:"Ver 7.1 Fase 2 — terminata il 3/11. Skirk (Cryo Sword) + Escoffier (Cryo Polearm) rerun."},
-    {type:"weapon", weapons:["Azurelight","SymphonistOfScents"], start:"2026-10-13", end:"2026-11-03"}
-  ],
-  bannerCurrent: [
-    {type:"char", chars5:["Mitya","Furina"], chars4:["Valeriy","Charlotte","Rosaria"], start:"2026-11-04", end:"2026-11-24", note:"Ver 7.2 Fase 1 — Mitya (Electro Catalyst, debutto) + Furina (Hydro Sword, rerun). 4\u2605: Valeriy, Charlotte, Rosaria."},
+    {type:"char", chars5:["Skirk","Escoffier"], chars4:["Dahlia","Candace","Mika"], start:"2026-10-13", end:"2026-11-03", note:"Ver 7.1 Fase 2 \u2014 terminata il 3/11. Skirk (Cryo Sword) + Escoffier (Cryo Polearm) rerun."},
+    {type:"weapon", weapons:["Azurelight","SymphonistOfScents"], start:"2026-10-13", end:"2026-11-03"},
+    {type:"char", chars5:["Mitya","Furina"], chars4:["Valeriy","Charlotte","Rosaria"], start:"2026-11-04", end:"2026-11-24", note:"Ver 7.2 Fase 1 \u2014 terminata il 24/11. Mitya (Electro Catalyst, debutto) + Furina (Hydro Sword, rerun)."},
     {type:"weapon", weapons:["StarseaedEdict","SplendorOfTranquilWaters"], start:"2026-11-04", end:"2026-11-24"}
   ],
-  bannerNext: [],
+  bannerCurrent: [
+    {type:"char", chars5:["Zibai","Linnea"], chars4:["Illuga","Aino","Ningguang"], start:"2026-11-24", end:"2026-12-15", note:"Ver 7.2 Fase 2 \u2014 Zibai (Geo Sword) + Linnea (Geo Catalyst) rerun, pity condiviso. 4\u2605: Illuga, Aino, Ningguang. In parallelo: Natlan Chronicled Wish (Varesa, Chasca, Xilonen, Mualani, Kinich)."},
+    {type:"weapon", weapons:["LightbearingMoonshard","GoldenFrostboundOath"], start:"2026-11-24", end:"2026-12-15"}
+  ],
+  bannerNext: [
+    {type:"char", chars5:["Anastasya","Danica"], chars4:[], start:"2026-12-16", end:"2027-01-05", note:"Ver 7.3 \u201cThe World She Loves\u201d Fase 1 \u2014 Anastasya (Cryo Bow, la Tsaritsa) + Danica (Electro Claymore), debutto. Date previste, 4\u2605 non ancora annunciati."}
+  ],
   events: [
     {name:"Stygian Onslaught", start:"2026-11-11", end:"2026-12-15"},
-    {name:"Trial of the Usurper", start:"2026-11-16", end:"2026-11-26"},
-    {name:"Stress Block Smashing Project", start:"2026-11-20", end:"2026-11-30"},
-    {name:"Frames of Fierce Splendor", start:"2026-11-27", end:"2026-12-07"},
-    {name:"Ley Line Overflow", start:"2026-12-07", end:"2026-12-14"}
+    {name:"Hour of Ruin \u2014 ricompense Archon Quest", start:"2026-11-04", end:"2026-12-15"},
+    {name:"Ley Line Overflow", start:"2026-12-07", end:"2026-12-14"},
+    {name:"Imaginarium Theater \u2014 Stagione 30", start:"2026-12-01", end:"2027-01-01"},
+    {name:"Ver 7.3 \u2014 aggiornamento", start:"2026-12-16", end:"2026-12-16"}
   ]
 };
 
